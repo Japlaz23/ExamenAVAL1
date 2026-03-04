@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactManager">
+    <artifact type="war" name="ExamenAVAL1:war">
+      <output-path>$PROJECT_DIR$/target</output-path>
+      <properties id="maven-jee-properties">
+        <options>
+          <module>ExamenAVAL1</module>
+          <packaging>war</packaging>
+        </options>
+      </properties>
+      <root id="archive" name="ExamenAVAL1.war">
+        <element id="artifact" artifact-name="ExamenAVAL1:war exploded" />
+      </root>
+    </artifact>
+    <artifact type="exploded-war" name="ExamenAVAL1:war exploded">
+      <output-path>$PROJECT_DIR$/target/ExamenAVAL1</output-path>
+      <properties id="maven-jee-properties">
+        <options>
+          <exploded>true</exploded>
+          <module>ExamenAVAL1</module>
+          <packaging>war</packaging>
+        </options>
+      </properties>
+      <root id="root">
+        <element id="directory" name="WEB-INF">
+          <element id="directory" name="classes">
+            <element id="module-output" name="ExamenAVAL1" />
+          </element>
+          <element id="directory" name="lib">
+            <element id="library" level="project" name="Maven: jakarta.servlet:jakarta.servlet-api:6.0.0" />
+          </element>
+        </element>
+        <element id="directory" name="META-INF">
+          <element id="file-copy" path="$PROJECT_DIR$/target/ExamenAVAL1/META-INF/MANIFEST.MF" />
+        </element>
+        <element id="javaee-facet-resources" facet="ExamenAVAL1/web/Web" />
+      </root>
+    </artifact>
+  </component>
+</project>
+
